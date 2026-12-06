@@ -3,7 +3,7 @@
 **AI Engineer & Researcher** · LLM applications · RAG · Agentic AI · Human–AI interaction
 
 I design, build and evaluate LLM-based systems that help people think, rather than think for them.
-PhD in Computer Science (Analytics), University of Technology Sydney.
+PhD in Data Analytics & AI, University of Technology Sydney.
 
 ### What I build
 - **Dialogic AI assistants:** I created *Functional Prompt Engineering*, a prompt architecture that splits
